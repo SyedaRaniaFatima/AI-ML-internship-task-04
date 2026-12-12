@@ -86,7 +86,7 @@ The dataset contains **2,000 subscriber records** across **14 attributes** (13 i
 
 ## How to Run the Project
 
-### 1. Local Execution
+###  Local Execution
 Ensure `app.py`, `requirements.txt`, and `South Asian Wireless Telecom Operator (SATO 2015).csv` are in the same project directory:
 
 ```powershell
@@ -97,11 +97,6 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-### 2. Online Deployment (Streamlit Community Cloud)
-1. Upload `app.py`, `requirements.txt`, `README.md`, `customer_churn_best_model.pkl`, and `South Asian Wireless Telecom Operator (SATO 2015).csv` to a public **GitHub** repository.
-2. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/), click **New app**, select your repository and branch, set the main file path to `app.py`, and click **Deploy**.
-
----
 
 ## Author Name
 * **Name:** Syeda Rania Fatima
